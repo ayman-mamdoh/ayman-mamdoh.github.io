@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.aymanmamdoh.qurankids",
+      "sha256_cert_fingerprints": [
+        "63:BC:19:02:CF:B1:E2:1B:6B:C6:51:FD:AC:5F:CC:87:B0:96:FD:42:8A:FE:26:F1:B6:88:ED:0B:D3:D3:BF:15"
+      ]
+    }
+  }
+]
